@@ -11,7 +11,7 @@ We welcome contributions from the community!
 
 ### Development Setup
 ```bash
-git clone https://github.com/vikrant-project/claude-openrouter.git
+git clone https://github.com/dreamagent-xyz/claude-openrouter.git
 cd public
 python3 -m venv venv
 source venv/bin/activate

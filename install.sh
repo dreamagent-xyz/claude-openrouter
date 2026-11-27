@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # Claude Code + OpenRouter Free Tier: One-Click Resilient Installer
-# Author: Vikrant Rana (https://github.com/vikrant-project)
+# Author: Vikrant Rana (https://github.com/dreamagent-xyz)
 # ==============================================================================
 
 set -e
